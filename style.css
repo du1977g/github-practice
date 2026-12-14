@@ -7,6 +7,8 @@ body {
   margin: 0;
   padding: 1rem;
   display: grid;
+  grid-template-rows: auto 1fr;
+  gap: 1rem;
   place-items: center;
   background: #fff4e8;
   color: #542c15;
@@ -23,7 +25,16 @@ body {
   text-align: center;
 }
 
-h1 {
+.page-header {
+  text-align: center;
+}
+
+.page-header h1 {
+  margin: 0;
+  font-size: clamp(1.5rem, 5vw, 2rem);
+}
+
+.counter h2 {
   margin: 0;
   font-size: 1.25rem;
 }
