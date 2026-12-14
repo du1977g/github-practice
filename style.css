@@ -8,18 +8,18 @@ body {
   padding: 1rem;
   display: grid;
   place-items: center;
-  background: #edf5ff;
-  color: #16345b;
+  background: #fff4e8;
+  color: #542c15;
   font-family: system-ui, sans-serif;
 }
 
 .counter {
   width: min(100%, 25rem);
   padding: clamp(1rem, 6vw, 2.5rem);
-  border: 1px solid #c7dcf6;
+  border: 1px solid #f3d3b5;
   border-radius: 1.5rem;
   background: #fff;
-  box-shadow: 0 1rem 2.5rem #174c8a14;
+  box-shadow: 0 1rem 2.5rem #8a461714;
   text-align: center;
 }
 
@@ -31,7 +31,7 @@ h1 {
 output {
   display: block;
   margin: 1rem 0 1.5rem;
-  color: #164caa;
+  color: #a53e08;
   font-size: clamp(3rem, 15vw, 6rem);
   font-weight: 700;
   font-variant-numeric: tabular-nums;
@@ -50,7 +50,7 @@ button {
   padding: 0.5rem 0.75rem;
   border: 0;
   border-radius: 0.75rem;
-  background: #1756b8;
+  background: #bc480b;
   color: #fff;
   cursor: pointer;
   font: inherit;
@@ -59,20 +59,20 @@ button {
 }
 
 button:hover {
-  background: #12458f;
+  background: #963807;
 }
 
 #reset {
-  background: #e4efff;
-  color: #164caa;
+  background: #ffe8d3;
+  color: #a53e08;
   font-size: 1rem;
 }
 
 #reset:hover {
-  background: #d3e5ff;
+  background: #ffdab8;
 }
 
 button:focus-visible {
-  outline: 3px solid #164caa;
+  outline: 3px solid #a53e08;
   outline-offset: 3px;
 }
